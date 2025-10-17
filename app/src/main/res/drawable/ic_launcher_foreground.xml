@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="18"
+        android:translateY="18"
+        android:scaleX="0.66"
+        android:scaleY="0.66">
+        <!-- Modern Coat Hanger and Stylized Silhouette in Gold / Champagne -->
+        <!-- Hook -->
+        <path
+            android:fillColor="#E8C59A"
+            android:pathData="M54,22 C48.5,22 44,26.5 44,32 C44,36.5 47,40 51,41.5 L51,45 L57,45 L57,40.5 C59.5,39 61,36 61,32 C61,28 58,25 54,25 C50.5,25 48,27.5 48,31 L44,31 C44,25.5 48.5,21 54,21 C60.5,21 65,25.5 65,32 C65,37 62,41 57,43 L57,46 L51,46 L51,47 L57,47 L57,48.5 C57,48.5 54,48.5 54,48.5 Z" />
+        <!-- Hanger Base Triangle with Rounded Edges -->
+        <path
+            android:fillColor="#E8C59A"
+            android:pathData="M54,46 L20,64 C18,65 18,68 20.5,69 L87.5,69 C90,68 90,65 88,64 L54,46 Z M54,53 L78,65 L30,65 L54,53 Z" />
+        <!-- Stylized Collar and Lapel Shape below hanger -->
+        <path
+            android:fillColor="#D8A873"
+            android:pathData="M42,67 L36,86 L50,86 L54,72 L58,86 L72,86 L66,67 Z" />
+        <!-- Star / Sparkle AI Accent -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M76,32 L78,38 L84,40 L78,42 L76,48 L74,42 L68,40 L74,38 Z" />
+    </group>
+</vector>
